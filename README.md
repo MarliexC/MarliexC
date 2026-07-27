@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Marliex Curry 👋
 
-<!--
-**MarliexC/MarliexC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ **Student at Marshall University** | **Game Developer**  
+ Based in **Huntington, WV**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech & Tools
+
+* **Game Engines & Design:** Unreal Engine 5 (C++ & Blueprints)
+* **Languages:** C++, Python, HTML/CSS
+* **Core Focus:** Game Development & Software Design
+
+---
+
+### What I'm Up To
+
+* 🔭 **Currently working on:** Unreal Engine 5 game projects
+* 🌱 **Currently learning:** Advanced C++ systems and gameplay architecture
+* 💬 **Ask me about:** UE5 Blueprints, game mechanics, and software development
+
+---
